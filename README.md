@@ -1,4 +1,4 @@
-# 방콕 생활 지도 · Bangkok Living Atlas
+# 방콕 생활 지도 · Bangkok Korean Living
 
 주재원 가족의 살아있는 경험이 담긴 곳.
 방콕에 새로 온 주재원·거주자 가족을 위한 생활 안내 지도입니다.
