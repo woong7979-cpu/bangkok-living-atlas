@@ -287,7 +287,7 @@ function GLView(el,{pins=[],color,small,onPick,frame,onFail}){
     pins(l){list=l;sel=null;pop&&pop.remove();if(loaded){draw();fit()}},
     select(i){sel=i;const p=list.find(q=>q.i===i);mk.forEach((m,k)=>m.getElement().classList.toggle('on',k===i));pop&&pop.remove();if(!p||!loaded)return;
       pop=new maplibregl.Popup({offset:20,closeButton:false,closeOnClick:false}).setLngLat([p.lng,p.lat]).setHTML(`<b>${esc(p.no?p.no+'. ':'')}${esc(p.n)}</b><small>${esc(p.area||'')}</small>`).addTo(map);
-      map.flyTo({center:[p.lng,p.lat],zoom:Math.max(map.getZoom(),15),duration:700})},
+      map.flyTo({center:[p.lng,p.lat],zoom:Math.max(map.getZoom(),16.3),pitch:Math.max(map.getPitch(),55),bearing:map.getBearing()||-18,speed:0.9,curve:1.5,essential:true})},
     clear(){sel=null;pop&&pop.remove();mk.forEach(m=>m.getElement().classList.remove('on'))}
   };
 }

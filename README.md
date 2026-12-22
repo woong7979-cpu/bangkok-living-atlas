@@ -6,3 +6,6 @@
 - 내용 고치기: `data.js` 한 파일 (자세한 방법은 [작성매뉴얼.md](작성매뉴얼.md) · [PDF](작성매뉴얼.pdf))
 - 지도: © OpenStreetMap contributors (ODbL) · OpenFreeMap 타일 · MapLibre GL JS
 - 문의: woong7979@gmail.com
+
+
+사이트: https://bangkok-korean-life.vercel.app
