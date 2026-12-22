@@ -30,7 +30,7 @@ const TABS = [
     subs:{ food:"한식당", chn:"한국식 중국집", goods:"한국 식품·반찬", comm:"한인 기관" } },
   { id:"live", ko:"살다", en:"Settle In", th:"อยู่", color:"#0E7C7B", map:true,
     title:"장 보고, 아프고, 학교 보내는 일상", lead:"마트·시장·병원·국제학교·관공서. 매일의 생활이 돌아가는 곳들입니다.",
-    subs:{ mart:"마트·정육", market:"시장", mall:"쇼핑몰", health:"병원", admin:"관공서·비자", school:"국제학교", home:"살기 좋은 동네", active:"운동·공원", care:"미용·생활", gift:"기념품·선물" } },
+    subs:{ home:"살기 좋은 동네", mart:"마트·정육", market:"시장", mall:"쇼핑몰", health:"병원", admin:"관공서·비자", school:"국제학교", active:"운동·공원", care:"미용·생활", gift:"기념품·선물" } },
   { id:"learn", ko:"배우다", en:"Learn & Culture", th:"เรียน", color:"#B7791F", map:true,
     title:"에어컨 아래 조용한 자리", lead:"직접 가보고 메모해 둔 도서관과 코워킹, 문화원과 박물관. 공부하는 아이와 일하는 어른 모두를 위해.",
     subs:{ study:"도서관·코워킹", center:"문화원", museum:"박물관", art:"아트·전시", kids:"아이와 함께" } },
